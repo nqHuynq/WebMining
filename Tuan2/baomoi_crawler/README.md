@@ -1,0 +1,1 @@
+1. Run shell: scrapy shell "https://baomoi.com/the-gioi.epi"
